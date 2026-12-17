@@ -1,0 +1,4 @@
+Thapa Autopilot remote password (only needed from your phone / outside this Mac):
+15zAAY61hRzY
+
+Change it: delete state/secrets.json and this file, then restart the web service; a new password is written here.

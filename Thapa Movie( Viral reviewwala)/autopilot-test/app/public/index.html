@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0A09">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Autopilot">
+<title>Thapa Autopilot</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div id="offline" role="status" hidden>Can't reach the Mac right now. Retrying…</div>
+<header class="top">
+  <a href="#/" class="brand" aria-label="Thapa Autopilot, all videos"><img src="/icon.svg" alt="" width="30" height="30"><span><b>THAPA</b> AUTOPILOT</span></a>
+  <a href="#/settings" id="healthPill" class="pill" aria-label="System health and settings"><i class="dotl"></i><span>…</span></a>
+</header>
+<main id="view"></main>
+<div id="dock" aria-live="polite"></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

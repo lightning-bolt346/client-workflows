@@ -1,0 +1,64 @@
+{
+ "roles": {
+  "acut": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium"
+  },
+  "voice": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium"
+  },
+  "direction": {
+   "model": "claude-opus-5-5",
+   "effort": "low"
+  },
+  "assets": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium"
+  },
+  "build": {
+   "model": "claude-sonnet-5-5",
+   "effort": "high"
+  },
+  "render": {
+   "model": "claude-haiku-5-5",
+   "effort": "low"
+  },
+  "upload": {
+   "model": "claude-haiku-5-5",
+   "effort": "low"
+  },
+  "learn": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium"
+  },
+  "chat": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium"
+  },
+  "fix": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium"
+  },
+  "doc": {
+   "model": "claude-haiku-5-5",
+   "effort": "low"
+  },
+  "fetch": {
+   "model": "claude-haiku-5-5",
+   "effort": "low"
+  }
+ },
+ "frameio": {
+  "account_id": "b50be40d-2a1d-425a-b519-69e70246825f",
+  "project_id": "b1016928-46a8-4c4a-8202-31a1a12c73e4",
+  "folder_id": "602a3699-d9e7-4fc6-81ef-7f49640d0627"
+ },
+ "minFreeGB": 25,
+ "retries": 2,
+ "ntfyTopic": "thapa-ap-50ad359fd9b4",
+ "port": 4317,
+ "budgets": {
+  "voice": 2.5
+ }
+}

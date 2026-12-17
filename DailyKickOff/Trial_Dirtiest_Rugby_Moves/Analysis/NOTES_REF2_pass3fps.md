@@ -1,0 +1,99 @@
+# REF2 Richie McCaw, 3 fps pass (30 fps source, 17:15, 207 sheets of 15)
+## 0:00-3:00
+- 0:00 aerial smoke trails > 1.6 stadium + year 2015 bottom right fades in, white > cyan > blue, and CARRIES OVER the cut to the next shot (2.6) while RICHIE MCCAW tag blurs in left. Two tags on screen, staggered.
+- 3.3 trophy + sparks, 4.6 TRY! sign, 5.3 fans, 6.6 hero close, 8.0 team, 9.3 hero shouts, 11.3 trophy fireworks to near white 12.0 > HARD cut to dark hands 12.3 (music stops there). Brightest to darkest = emotional drop.
+- 13.0-15.0 NO / NO FAREWELL / NO FAREWELL TOUR, then NO / NO LAP OF HONOUR: centre white glow caps, words ADD one by one with the voice (line builds, not replaced). Text stays while shots cut under it.
+- 17.0 face with blood, slow. 19.7 bright > 20.3-22.3 same shot darkens (exposure drop on the voice) .
+- 22.6-29.6 contrast list: other players, social profile page scroll with blurred sides (26.0-26.7), advert. ~1-2 s each.
+- 30.0 black and white boot lace, tape (texture shots). 35.6-40 haka held 4.6 s, almost still, slow push.
+- 41.3 dark vignette on old footage. 43.6-46.0 headline card: condensed white caps, black bg, dim player behind, thin rule, serif small text, edges soft. Held 2.6 s, slow push.
+- 50.6-51.6 paper article flicker, phrase "Richie McCaw is a cheat" LOCKED in place, 4 pages at ~3 a second. Gibberish text "Something / Here / Home" again = error to avoid.
+- 52.0-54 4:3 footage: sharp centre over blurred copy filling the sides. 53.3 on: quotes from others get small white subtitle, bottom centre, sentence case. Subtitle spelling "Ritchie" = error. Subtitle starts on the shot before the speaker.
+- 59.0-1:02 interview bite with native audio, 3 s. 1:04.6 funny fan sign straight after = humour release.
+- 1:10.3-1:14 walking away in dark, 4 s hold. 1:22-1:27.3 haka, single push from mid shot to screaming face over 5.5 s = intensity with no cut.
+- 1:49.3-1:54.2 road at dusk 5 s > CUT TO BLACK 1:54.3 to 1:55.0 (logo stays). Ends intro, starts chapter.
+- 2:00-2:04 generic stock to show the idea (salad, kids team, coach shouting), each ~1 s. 2:04.6-2:06 signature writes itself over a kicked ball, black ink on green.
+- 2:06.3-2:09.3 subscriber badge bottom right: blue neon speech bubble, number rolls 10K > 11K > 12K, wobbles, over normal footage while voice asks to subscribe.
+- 2:15.3 childhood photo: starts blurred, sharp in ~0.35 s, slow push. 2:16.3 HAKATARAMEA VALLEY tag, left low, stays white with glow (no blue) on bright field.
+- 2:19-2:23 one still mountain 4 s = slow breath. 2:24.6-2:35 era stock (classroom, farmer, boys washed sepia, boy silhouette, lone field).
+- 2:35.3 JIM MCCAW tag placed in the empty space beside the head, right side, white > blue. 2:37.6 archive portrait: blur-in, halftone/edge texture, sides filled with blurred copy.
+- 2:36.6-2:50 pilot story: cockpit, grey dogfight gun-camera style film, gauges, double exposure hand + sky 2:46.6 (3.4 s). Colour goes cold grey = past war.
+- 2:50-2:58 amateur match used as stand-in. 2:58.6 school kids backs.
+## 3:00-6:00
+- 3:14 generic restaurant, 3:15.6 town still with push. 3:17.6-3:18.6 article text card over a defocused scene: text starts blurred, sharp in ~0.4 s, edges kept soft, link word blue. Only 1.3 s on screen = too short to read (error); dense body copy.
+- 3:19-3:22.3 out-of-focus hand with note held 3.3 s; 3:46.6-3:50.3 macro pen held 3.7 s: hides the real thing, builds curiosity, then 3:50.6 G.A.B. note revealed in black and white with film scratches.
+- 3:31 slow zoomed celebration; 3:39-3:42 coaches clap > fans > hero shout = reaction trio after a good action.
+- 3:53-4:05 re-creation of childhood: faces blurred/hidden, film dust, warm light, then dark silhouette at window held 5.7 s.
+- 4:05.3-4:20 interview bite 12.7 s with only subtitles; subtitle starts 0.3 s BEFORE the cut to the speaker (sound leads picture = J cut); last line runs over the cutaway 4:18 (L cut). Biggest smoothness trick.
+- 4:20.3 haka burst straight after the quiet. 4:25.3 hotel mirrored shot. 4:29.6 START / START AGAIN word build in the dark empty part of the frame.
+- 4:33.3 real note photo with paper texture.
+- 4:38.3-4:40 camera move into tackle. 4:41.3 rack focus.
+- 4:48.6-4:51 full question on 2 lines: line 1 appears, line 2 wipes up from behind a mask, then both blur and come back blue with glow at 4:50.3. Background darkened for reading.
+- 4:51.3-4:55.3 young face held 4 s. 5:03-5:07 crowd still 4 s with slow push.
+- 5:13.3 year 2001 bottom right white > cyan > blue, 1.3 s. 5:16.0 round stopwatch graphic pops in bottom left (scales 0 to full in ~0.35 s), ring fills clockwise, blue 08, label types on; sticks over the cut to the next shot.
+- 5:24 JOHN MITCHELL tag appears 0.7 s AFTER the cut, when the name is said; stays blue to the end 3.3 s.
+- 5:30-5:31 name tag JOSH KRONFELD on the still: moving clip then still photo of same man.
+- 5:32.6-5:56.6 old 4:3 match: native picture in centre, blurred sides, 24 s run with real crowd sound probably; cuts on action 0.7-2 s; close-up after each action.
+- 5:42.3 faint broadcast caption left in the source for 1 frame (error: crop or cut later).
+- 5:57-6:00 coach extreme close, then hidden behind glass = pressure.
+## 6:00-9:00 (foul play / cheating section = closest to our script)
+- 6:03.3-6:06.3 young post-match interview bite, native sound.
+- 6:10-6:18 full try uncut across 3 angles with natural speed, ends on close smile; 6:18.6-6:35.6 ruck after ruck, EACH 3-5 s, wide > tight > different match. Violence is left to play, not chopped.
+- 6:36-6:39 hurt player at medical table held 3.3 s = consequence shot.
+- 6:39.3-7:06 rucks again, 5-7 s holds; the viewer must SEE the offence, so no text at all on these.
+- 7:06.3 BOB DWYER: speaker on black, name tag at 7:07.0 (0.7 s after cut) white > cyan > blue > FADES OUT by 8.9. So tag life ~2 s when the shot is long.
+- 7:14.3 still with IMANOL HARINORDOQUY tag, tag on from the first frame.
+- 7:15.6-7:16.6 footage plays bright, then DARKENS AND BLURS in place (0.6 s) and the quote card comes up over the same moving footage. Best card entry: no cut needed.
+- 7:16.6-7:19.3 quote card: kicker heading, big condensed quote, italic serif credit; only the last words FINAL OFFSIDE go blue with a brush as they are said.
+- 7:19.6 mics 3 s. 7:23.6-7:27.3 two headline cards: THE GRUB 0.9 s, MASTER OF THE DARK ARTS 3 s. Typo McCOW = error. Background footage keeps moving under the cards.
+- 7:40.6 WAYNE BARNES tag, 1 s.
+- 7:57.3-8:04.0 long quote 7 s: heading white, body serif; blue wash travels word by word exactly with the voice; background footage CUTS under the card at 8:01.6 without touching the text. Keeps a long read alive.
+- 8:15.6-8:19.3 coach over shoulder + huddle 4 s still = pause. 8:19.6-8:23.3 second quote card, same karaoke wash, 4 s.
+- 8:23.6-8:28.6 ruck 3.6 s > zoomed tighter angle 1.3 s (digital punch-in into the offence).
+- 8:29-8:34 four trophy lifts, 1-1.3 s, same pose each = match cut chain. 8:34.3 straight to head down loss = contrast cut.
+- 8:42-8:47.3 subscribe scene: channel page, click, pink flash, held 5.5 s (too long and frozen for last 3 s).
+- 8:51-8:58.6 one ruck uncut 7.7 s.
+## 9:00-12:00
+- 8:59-9:07 defeat: two faces held 4 s each, no text. 9:12 old trophy film = expectation; 9:16.6 year 2007 tag fades in on the walk-out, stays 3.6 s.
+- 9:22.6 fans happy > 9:24.6 short cross dissolve (about 0.3-0.5 s) to a worried man = one of very few dissolves; used for mood turning.
+- 9:30.3 French scream cut straight off the calm line-up = contrast.
+- 9:34.6-9:39.3 key ruck near then wide. 9:39.6-9:44.3 score graphic: crest left, number, crest right, centred; numbers count 16-14 > 19-17 > 20-18 in ~0.7 s then stay 4 s; desaturated slow footage of the screaming rival under it.
+- 9:44.6-10:11 grief run: people walking in the night, player faces, coaches, tired child, old couple at home (stock), 2-5 s each, no text. Public reaction makes the size of the loss.
+- 10:11.3 same press conference shot seen at 9:52.6: REPEATED = error. 10:14-10:21 speaker face 7 s.
+- 10:30 whip-blur start of shot. 10:44 stadium from air 2.3 s > 10:46.3 2011 tag: chapter start pattern = aerial + year.
+- 11:01.3 card grows out of the action: footage keeps moving but blurs, text blur > sharp 0.35 s, then blue paint brush wipes behind BROKEN FOOT 0.7 s as it is said. 11:03.3 background cuts under card. 3.6 s.
+- 11:05.6-11:10.3 THE SECOND FRACTURE: same card, 4.8 s. Blue brush = solid paint with dry edges, letters turn darker blue inside (hard to read, weak contrast). Broken glyphs: 'stres~' = error.
+- 11:26.6-11:38.6 quote card held 12 s, NO karaoke, background changes ~6 times below. Too long; weaker than 7:57 version.
+- 11:40.3-11:42 the same tackle as 8:51 repeated.
+- 11:46 DAN CARTER still + tag both blur in together. 11:49.3 footage dims and blurs then CARTER RULED OUT card 11:49.6-11:53.3; body has gibberish 'epcanmed', 'frory' = error.
+- 11:53.6-11:59.3 drop goal uncut 6 s.
+## 12:00-15:00
+- 12:00-12:02.3 hero jog after the goal 2.7 s = let the score breathe. 12:05-12:12.7 rucks 2-3.7 s, low tight angle = pain is readable.
+- 12:13-12:24.3 full-time celebration handheld, ONE take about 11 s uncut, camera lost in the crowd. Emotion = leave it alone.
+- 12:24.6 GRAHAM HENRY tag on still, 1 s. 12:25.6 vertical/narrow clip with blurred sides.
+- 12:28.3-12:32.0 HE CAN HARDLY WALK card: blur > sharp 0.4 s; heading + subhead + body; only the quoted words in the body turn blue, 2 lines in ~1.8 s. 3.8 s total.
+- 12:32.3 goes back to the SAME celebration take (continues after the card) = card as insert. 12:34.6 cross dissolve to dejected rival face.
+- 12:38.3 aerial 1 s > 12:39.3 year 2015: slow version, opacity fade 0.7 s, white till 12:40.7, cyan till 12:42.3, blue from 12:42.6, stays to 12:44.3 = 5 s. The colour travel stretches with shot length.
+- 12:44.6-12:47.3 score graphic 12-30 > 16-33 > 17-34, rolls ~0.7 s, rides over one cut.
+- 12:47.6-12:55.3 wide podium > wide lights 2 s hold > trophy lift with fireworks held 4 s. Biggest, brightest frame kept for the peak.
+- 13:01.3-13:04.3 hotel interview bite. 13:07 training still-like shot 2 s.
+- 13:13-13:15.7 rival staff cheer > 13:16-13:18.7 loser head down 2.7 s = contrast pair.
+- 13:20.3-13:23 tackle; 13:23.3 card THE NEXT MC_CAW grows out of same moving footage; subhead blue wash 1 s; 3.3 s. 'MC_CAW' underscore + 1 px soft edges.
+- 13:26.6-13:30.3 almost black shot of number 7 shirt, slow push, 4 s = quiet symbol shot. Then hard cut to fast modern action 13:30.6-13:53.3, shots 1.3-3.3 s (energy block).
+- 13:53.6 thinking face 3.3 s. 13:58.3 press room 3 s. 14:01.3 man alone on beach wide 2.7 s > 14:04 close with sun flare 4 s = lonely/legacy mood.
+- 14:08 tunnel 3.6 s. 14:18.3-14:23.3 house at night through window, 5.3 s static > 14:23.6 red fireworks, hardest quiet/loud jump in the film.
+- 14:26.6-14:29.3 celebration shot from 12:44.6 reused clean, earlier start = repeat.
+- 14:40.3-14:45 walking off down the tunnel clapping, back to camera, 5 s = farewell image. 14:46-15:00 handheld fan walk shots 1.3-4 s, native camera flash at 14:55.0.
+## 15:00-17:15 (complete)
+- 15:00.3-15:11.7 plane shots, calm, 2-4.3 s; the plane shot at 15:09 is the same as 15:00.3 = reused.
+- 15:12-15:16.7 IT DIDN'T SPIN MY WHEELS card 4.9 s: quote in the body goes blue with the voice over ~2.3 s, then rests 1.7 s. Typo 'wou' = error.
+- 15:20-15:22.3 note writing + real G.A.B. note = callback to the opening symbol.
+- 15:27.3-15:30.3 old home video, camera pan, mother reacting = strongest real emotion, 3 s uncut.
+- 15:30.7-15:34 NOT LIMPING TO THE END card: first frame fully blurred, sharp by 15:31.0; lower paragraph is pure nonsense text = worst error in the film.
+- 15:42-15:52.7 back of number 7, 2.7 s; wide guard of honour 5.7 s still. 16:01.7-16:12.7 helicopter: 5.6 s + 5.6 s = life after rugby, longest calm holds, film ending on the helicopter leaving.
+- 16:13-16:22.7 hard cut to unrelated modern tries = energy for the call to action.
+- 16:23-16:30 montage of hero with stronger colour (brighter, more saturated, higher contrast) = recap look.
+- 16:30.3 onwards = TEASER FOR ANOTHER VIDEO, and it is our exact format: three funny/odd clips 1.7-3.3 s each with strong dark vignette, then
+- 16:59.3-17:02 title line over a running shot: THESE ARE THE MOST EMBARRASSING / MOMENTS IN RUGBY HISTORY. Words arrive one by one with the voice, each comes up from slightly BELOW the line and from transparent to white; when the line is done the whole text goes blue; second line repeats it. Centred, two lines, no card. Sits over a white shirt = blue hard to read.
+- 17:02.3-17:08 nightclub and amateur clips, picture turns blue and blurred, tiny credit ticker runs right to left at the bottom from 17:05.
+- 17:08.3 cut to black, 17:09.6-17:10.6 fade in: Comment "GAB" if you've watched until the end + heart, held to 17:15.

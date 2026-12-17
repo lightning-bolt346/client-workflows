@@ -1,0 +1,31 @@
+{
+  "_source": "Sampled from channel avatar + recent thumbnails, 2026-12-03",
+  "name": "Viral Reviewwala",
+  "handle": "@Viralreviewwala",
+  "colors": {
+    "red": "#EA0F14",
+    "redDeep": "#670101",
+    "redDark": "#250101",
+    "yellow": "#F7D34C",
+    "cream": "#FCF9ED",
+    "black": "#0B0B0B",
+    "skin_note": "never tint skin; keep face natural"
+  },
+  "fonts": {
+    "display": "Anton-Regular.ttf (thumbnail-style condensed caps)",
+    "displayAlt": "BebasNeue-Regular.ttf",
+    "label": "Oswald-Variable.ttf (600-700, tracked caps for tags/chips)",
+    "body": "Montserrat-Variable.ttf / Inter-Variable.ttf",
+    "hindi": "Mukta-ExtraBold.ttf / Mukta-Bold.ttf",
+    "classic": "Cinzel-Variable.ttf / PlayfairDisplay-Variable.ttf (serious/classic films only)"
+  },
+  "fontDir": "channel assets and info/brand/fonts (also installed in ~/Library/Fonts)",
+  "logo": "logo_circle.png (1254px, transparent outside circle)",
+  "banner": "channel.banner_uncropped.jpg",
+  "rules_note": "Inputs, not hard rules: use when they fit the video (client said style is free per video).",
+  "observed": [
+    "Red + yellow are accents, never full-screen backgrounds behind his face",
+    "One accent colour per graphic; yellow = names/keywords, red = numbers/ranks/warnings",
+    "Text always on a dark plate or with shadow; never thin text on trailer footage"
+  ]
+}
